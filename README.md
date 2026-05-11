@@ -1,8 +1,11 @@
 # Hi there 👋
 ## I'm Dhyey Patel
 
-MS CS candidate building applied AI, data systems, and product experiences 🚀  
+MS CS candidate and software developer building full-stack tools, data-rich interfaces, and practical ML systems 🚀  
 I'm interested in reliable AI products, evaluation, experimentation, and full-stack systems that turn messy data into usable tools.
+
+**Portfolio:** [dhyey-patel.vercel.app](https://dhyey-patel.vercel.app/)  
+**LinkedIn:** [linkedin.com/in/dhyey-patel-page](https://www.linkedin.com/in/dhyey-patel-page/)
 
 ## 🌱 Current
 - Graduate Assistant at Eastern Michigan University, building accessible, data-driven tools for program discovery and student workflows
@@ -49,7 +52,3 @@ Interactive automata visualizer with NFA → DFA conversion, DFA minimization, v
 - Data-rich product experiences
 - Human-centered tooling
 - Anime, chess, and building things that are both useful and fun 😄
-
-## 🌐 Links
-- Portfolio: https://dhyey-patel.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/dhyey-patel-page/
