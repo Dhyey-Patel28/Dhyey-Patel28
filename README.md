@@ -29,10 +29,10 @@ Telemetry analytics pipeline on AWS using Kafka for ingestion, Spark for process
 **Tech:** Kafka, Spark, AWS (EC2/S3)  
 [Repo](https://github.com/Dhyey-Patel28/drone-flight-data-analytics)
 
-### 💼 Job Fair Match
-Swipe-based job matching platform with responsive browse → swipe → match flows, normalized relational schema design, backend endpoints, and authentication/authorization.  
-**Tech:** Next.js, TypeScript, Prisma, PostgreSQL, Vercel  
-[Repo](https://github.com/Dhyey-Patel28/job-matching-platform) · [Live Demo](https://job-fair-match.vercel.app/)
+### 💼 Pairoq
+Job matching app where a chat opens only after the candidate and the employer both say yes. Anyone can play both sides of a match without an account. Matching stays correct when two people act at the same instant, and privacy and race conditions are tested against a real database on every push.  
+**Tech:** Next.js, TypeScript, Prisma, PostgreSQL, Three.js, Vercel  
+[Repo](https://github.com/Dhyey-Patel28/pairoq) · [Live Demo](https://pairoq.vercel.app/)
 
 ### ♟️ Automata Workbench
 Interactive automata visualizer with NFA → DFA conversion, DFA minimization, validation, and import/export support for reproducible examples.  
